@@ -1,69 +1,115 @@
-<h1 align="center">Hi, I'm Krishna 👋</h1>
+# Hi, I'm Krishna Shankar 👋
 
-<p align="center">
-  <b>IMCA student at Parul University · Machine learning & cybersecurity enthusiast</b><br>
-  <i>Building things that detect threats, and explaining why they do.</i>
-</p>
+### Software Developer | Cybersecurity Enthusiast | Automation Explorer
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Parul%20University-IMCA-2648A6?style=for-the-badge" alt="Parul University IMCA">
-  <img src="https://img.shields.io/badge/Focus-ML%20%7C%20Cybersecurity-FAAD5A?style=for-the-badge" alt="Focus: ML and Cybersecurity">
-  <img src="https://img.shields.io/badge/Status-Open%20to%20collaborate-2EA043?style=for-the-badge" alt="Open to collaborate">
-</p>
+I enjoy building practical software solutions, exploring cybersecurity technologies, and developing applications that solve real-world problems.
 
----
+I'm interested in the intersection of **Software Engineering, Cybersecurity, AI, and Automation**, with a focus on continuous learning and building meaningful projects.
 
-## 🧑‍💻 About me
-
-- 🎓 Pursuing **IMCA (Integrated MCA)** at **Parul University**, Vadodara, India.
-- 🔬 Currently working on a research paper on **robust and explainable machine learning for rare-attack detection in network intrusion detection systems**, for AISCT 2026–27.
-- 🌱 Learning: explainable AI (SHAP), adversarial robustness, and handling imbalanced data.
-- 🤝 Happy to collaborate on student projects in machine learning, data science and cybersecurity.
-- 📫 Reach me: **[add your email or LinkedIn link]**
-
-## 🛠️ Tech stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-<!-- Add or remove badges to match what you actually use: Java, SQL, HTML/CSS, JavaScript, Jupyter, etc. -->
-
-## 📚 Areas of interest
-
-| Area | What I'm exploring |
-|------|--------------------|
-| 🛡️ Cybersecurity | Network intrusion detection, rare-attack detection |
-| 🤖 Machine learning | Random Forest, XGBoost, neural networks, class imbalance |
-| 🔍 Explainable AI | SHAP and how stable explanations are under perturbation |
-| 📊 Data science | Data cleaning, evaluation metrics, reproducible experiments |
-
-## 🚀 Projects
-
-> Replace these with your own repositories, and pin your best ones on your profile.
-
-- **[Project name]**: one line on what it does and what you used. [Link]
-- **[Project name]**: one line on what it does and what you used. [Link]
-- **Intrusion detection research** *(work in progress)*: comparing imbalance-handling methods, robustness and explanation stability on public intrusion datasets. Code and results will be added after the experiments are complete.
-
-## 🎯 Currently
-
-- Running experiments and writing up my first research paper.
-- Improving my Python and machine learning projects, with a focus on honest evaluation and clear documentation.
-
-## 📈 GitHub activity
-
-<!-- Optional: remove the leading and trailing comment markers to turn this on. These cards come from a third-party service and can be slow or unavailable.
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=MajesticTrickste&show_icons=true&hide_border=true" alt="GitHub stats">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MajesticTrickste&layout=compact&hide_border=true" alt="Top languages">
-</p>
--->
+- 🎓 Integrated MCA (IMCA) – Parul University
+- 💻 Interested in Software Development, Mobile Applications & Backend Engineering
+- 🛡️ Exploring Security Operations Center (SOC), SIEM, SOAR & Security Automation
+- 🤖 Exploring AI, Machine Learning & Intelligent Automation
+- 🌱 Continuously learning and experimenting with emerging technologies
+- 🤝 Open to collaborating on software development and cybersecurity projects
 
 ---
 
-<p align="center">
-  ⭐ If you find something useful here, feel free to star a repository, and thanks for visiting!
-</p>
+## 🛠️ Technical Skills
+
+### Programming Languages
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+
+### Development & Frameworks
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### Cybersecurity & Automation
+![Wazuh](https://img.shields.io/badge/Wazuh-0266C8?style=for-the-badge&logoColor=white)
+![TheHive](https://img.shields.io/badge/TheHive-SOC_Operations-orange?style=for-the-badge)
+![Shuffle](https://img.shields.io/badge/Shuffle-SOAR-blue?style=for-the-badge)
+![VirusTotal](https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 🛡️ 1. SOC Automation Framework
+**Technologies:** Wazuh | Sysmon | Shuffle SOAR | VirusTotal | TheHive
+
+A cybersecurity lab documenting an automated security monitoring and incident-response workflow.
+
+- Windows endpoint monitoring using Sysmon and Wazuh.
+- Security alert generation and investigation.
+- Automated hash reputation checks using VirusTotal.
+- Alert forwarding to TheHive for investigation.
+
+🔗 [View Repository](https://github.com/MajesticTrickster/SOC_Automation-Public)
+
+### 🚨 2. PinkAlert – Women's Safety Application
+**Technologies:** Flutter | Dart | Database Integration
+
+A mobile application designed to support women's safety through emergency assistance features.
+
+- Emergency location sharing with trusted contacts.
+- Emergency communication features.
+- SOS integration.
+- Safety-focused application interface.
+
+🔗 [View Repository](https://github.com/MajesticTrickster/PinkAlert---A-Women-Safty-Application-Public)
+
+### 🌍 3. Luminous Travo – Travel Booking Application
+**Technologies:** Java | Kotlin | Firebase | Android Studio
+
+An Android-based travel booking application designed to simplify destination discovery and travel management.
+
+- Destination exploration and search.
+- Hotel and vacation stay discovery.
+- Ratings, reviews and wishlist.
+- Booking management and ticket downloads.
+- Firebase database integration.
+
+🔗 [View Repository](https://github.com/MajesticTrickster/LuminousTravo)
+
+---
+
+## 🎯 Areas of Interest
+
+- Software Development & Application Engineering
+- Cybersecurity & Security Operations
+- SIEM, SOAR & Security Automation
+- Artificial Intelligence & Machine Learning
+- Cloud Technologies & Backend Development
+- REST APIs & Database Management
+- Intelligent Business Solutions
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MajesticTrickster&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MajesticTrickster&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=MajesticTrickster&theme=tokyonight&hide_border=true)
+
+---
+
+## 🤝 Let's Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-MajesticTrickster-181717?style=for-the-badge&logo=github)](https://github.com/MajesticTrickster)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Krishna_Shankar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishna-shankar-a82176296/)
+
+---
+
+⭐ *Building, learning, experimenting, and evolving — one project at a time.*
